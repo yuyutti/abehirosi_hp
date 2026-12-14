@@ -1,0 +1,6 @@
+{
+    "files.encoding": "shiftjis",
+    "liveServer.settings.headers": {
+        "Content-Type": "text/html; charset=Shift_JIS"
+    }
+}
